@@ -89,4 +89,94 @@ dict(slug="renter-friendly-kitchen-storage", title="Kitchen storage for renters:
 <h2>Buy for the next kitchen too</h2>
 <p>You may move before the organizer wears out. Adjustable and freestanding pieces are more likely to fit the next place than something sized exactly to this one.</p>""",
  shop=[("Slim rolling carts","slim rolling cart kitchen narrow","Overall width including the handles"),("Over-the-door cabinet racks","over cabinet door organizer","Hook width against your door thickness"),("Under-shelf baskets","under shelf basket","The shelf thickness the arms accept")]),
+dict(slug="corner-cabinet-storage", batch=2, title="Corner cabinet storage: what fits through the door",
+ desc="In a corner cabinet, the door opening limits you before the space inside does. Here is how to measure both.",
+ pin="Corner cabinet? Measure the door before the inside", body="""
+<p><b>Everything has to go in through the door, so start with the opening.</b> A corner cabinet can be roomy inside and still refuse an organizer that would sit there perfectly.</p>
+<h2>Work out which kind you have</h2>
+<ul><li><b>Blind corner:</b> an ordinary door on one side, with a hidden area running behind the next cabinet.</li>
+<li><b>Angled or L-shaped corner:</b> the door sits across the corner or folds, and you can see most of the space when it's open.</li></ul>
+<h2>Measure these five things</h2>
+<ol><li>Clear opening width with the door open, including hinges</li><li>Clear opening height</li><li>Inside depth from the opening to the back wall</li><li>Total inside width, including the hidden part</li><li>Any post, shelf support or pipe inside</li></ol>
+<h2>Getting a turntable in</h2>
+<p>If a turntable is wider than the opening, you may be able to pass it through standing on its edge. For that, the clear height needs to be more than its diameter, and you need space inside to lay it flat. For example, a 16-inch turntable won't go flat through a 12-inch opening. It may go in on its edge if the opening is 20 inches tall.</p>
+<h2>Using a blind corner without hardware</h2>
+<p>Put a long bin with a handle in the hidden part and keep rarely used things in it. You'll need to lift out what's in front to reach it, so it suits a holiday platter better than a daily pan. Swing-out units reach further, but many screw into the cabinet, so ask first if you rent.</p>""",
+ shop=[("Corner cabinet turntables","lazy susan corner cabinet turntable","Diameter against both your opening and the space inside"),("Long bins with handles","long narrow storage bin with handle cabinet","Width against the opening, and weight when full"),("Wedge-shaped bins","lazy susan wedge bins","The turntable size they're made for")]),
+dict(slug="narrow-gap-beside-fridge", batch=2, title="Using the narrow gap beside your fridge",
+ desc="How to size a slim rolling cart, and when to leave the gap empty.",
+ pin="That gap by your fridge could be a pantry", body="""
+<p><b>Check your fridge manual before you fill the gap.</b> Many fridges need open space around them for air. If yours needs that side clear, the gap isn't storage.</p>
+<h2>Measure the gap in four places</h2>
+<ol><li>Width at the floor, between the baseboard and the fridge</li><li>Width at waist height</li><li>Width at the top</li><li>Depth from the wall to the front of the fridge body</li></ol>
+<p>Use the smallest width. Walls and floors are rarely perfectly straight, and a baseboard can take a noticeable bite out of the gap.</p>
+<h2>Do the sum</h2>
+<p>Take a quarter inch off each side so the cart can roll. If the narrowest point is 7 inches, look for a cart no wider than 6&frac12; inches overall. That includes handles and any wheels that stick out.</p>
+<h2>Before you load it</h2>
+<ul><li><b>Tall and narrow means tippy.</b> Put cans and bottles at the bottom and light things on top. Pull it out slowly.</li>
+<li><b>Mind the heat.</b> The side of a fridge can feel warm, so it's a poor place for oil, chocolate or medicine.</li>
+<li><b>Check the fridge door.</b> Some doors swing past the side of the fridge and will hit a cart that sticks out.</li>
+<li><b>Keep the plug and any water shut-off reachable.</b></li></ul>
+<p>If small children can reach it, choose something that can't be pulled over, or skip it.</p>""",
+ shop=[("Slim rolling carts","slim rolling storage cart 6 inch wide","Overall width with handles and wheels"),("Narrow slide-out pantries","narrow slide out pantry cart kitchen","Height, and whether it feels stable when pulled out")]),
+dict(slug="spice-rack-size", batch=2, title="What size spice rack do you need?",
+ desc="Count your jars and measure one. Those two numbers tell you which type of rack will hold them all.",
+ pin="Count your spice jars before you buy a rack", body="""
+<p><b>Measure your widest jar, then see how many fit across the shelf or drawer.</b> Racks sold by jar count assume a certain jar size, and yours may be bigger.</p>
+<h2>Tiered rack on a shelf</h2>
+<p>Divide the rack width by the jar width and round down. With 2-inch jars on an 11-inch rack, that's 5 jars a row, so a three-tier rack holds 15 with every label showing.</p>
+<p>Check the height at the back row. If the top step is 4 inches high and your jars are 4 inches tall, you need more than 8 inches of clear height, plus room to lift a jar out.</p>
+<h2>Lying flat in a drawer</h2>
+<p>Here jar height sets the number of rows. In a drawer 14&frac12; inches wide and 19 inches deep, jars that are 2 inches wide and 4 inches tall fit 7 across and 4 rows deep, for 28 jars. A sloped insert changes the count, so go by its own drawing.</p>
+<h2>On the inside of a door</h2>
+<p>Close the door with a jar held where the rack would go, or measure from the closed door to the shelf edge. If the jar plus the rack is deeper than that gap, the door won't shut.</p>
+<h2>Where to keep it</h2>
+<p>Heat, light and moisture make spices lose flavor faster. The shelf right above the stove is handy, but a cool, dark cabinet is kinder to them.</p>""",
+ shop=[("Tiered spice shelves","tiered spice rack cabinet expandable","Step depth against your widest jar"),("Drawer inserts for spices","spice drawer organizer insert","Height with a jar lying in it"),("Door-mounted spice racks","cabinet door spice rack no drill","Total depth with jars in place")]),
+dict(slug="pot-lid-storage", batch=2, title="Pot lid storage that lets the door close",
+ desc="Lid handles are what usually get in the way. Measure how far they stick out before you pick a rack.",
+ pin="Pot lids: measure the handle, not just the lid", body="""
+<p><b>Measure two things on your largest lid: how wide it is, and how deep it is including the handle.</b> The second number decides whether a cabinet door will close.</p>
+<h2>Inside the cabinet door</h2>
+<p>Measure from the inside of the closed door to the front edge of the shelf. Compare that with the lid's depth plus the rack. For example, a lid that is 2&frac12; inches deep with its handle won't clear a 2-inch gap, whichever rack you buy.</p>
+<p>You can sometimes gain room by mounting the rack where there's no shelf behind it. In a base cabinet with a half-depth shelf, there may be plenty of space.</p>
+<h2>Standing upright on a shelf</h2>
+<p>This is the simplest choice for a rental, since nothing gets attached. You need clear height for the widest lid, plus about an inch to lift it out. An 11-inch lid needs roughly 12 inches or more, once you add the height of the rack's base.</p>
+<h2>In a deep drawer</h2>
+<p>Lids can stand in a row behind an adjustable divider. Measure the clear height with the drawer closed, because the frame above is usually the limit.</p>
+<h2>Fewer lids, less rack</h2>
+<p>Before you buy, match each lid to a pan. Any lid without a pan can go, and you may need a smaller rack than you thought.</p>""",
+ shop=[("Upright lid organizers","pot lid organizer rack cabinet adjustable","Gap between dividers against your thickest lid"),("Door-mounted lid racks","pot lid rack cabinet door no drill","How far a lid sticks out once it's in the rack"),("Adjustable drawer dividers","adjustable deep drawer dividers kitchen","Shortest and longest length, and height")]),
+dict(slug="bins-for-deep-pantry-shelves", batch=2, title="How to size bins for deep pantry shelves",
+ desc="Bins turn a deep shelf into a set of drawers, if you leave room for your hands.",
+ pin="Deep pantry shelves? Size your bins like this", body="""
+<p><b>Pick bins nearly as deep as the shelf, so nothing gets lost behind them.</b> Then you pull one bin forward instead of moving ten things.</p>
+<h2>Plan the width</h2>
+<p>Add up the outside widths, including rims and handles. On a shelf 30 inches wide, three 10-inch bins fill it exactly and will jam. Three 9&frac12;-inch bins take 28&frac12; inches and leave 1&frac12; inches to share between them.</p>
+<p>Check the opening too. If a door frame covers part of the shelf, a bin at the edge may not slide straight out.</p>
+<h2>Plan the depth</h2>
+<p>On a 16-inch shelf, a 15-inch bin leaves an inch at the front, so the door can close. If the only bins you like are much shorter than the shelf, put backup stock behind them and label the front.</p>
+<h2>Plan the height</h2>
+<p>Leave a couple of inches between the top of the bin and the shelf above, so you can see in and reach in. A low front makes this easier.</p>
+<h2>Think about weight</h2>
+<p>A big bin full of cans is heavy and awkward to pull from a high shelf. Use small bins for cans and keep them low. Save the large ones for chips, pasta and paper goods.</p>
+<h2>Clear or solid?</h2>
+<p>Clear bins show what's running out. Solid ones hide the mess but need a label. Either way, measure first and buy one to test before you buy a matching set.</p>""",
+ shop=[("Clear pantry bins","clear pantry bins with handles deep","Outside width at the rim, not at the base"),("Open-front bins","open front stackable pantry bins","Whether you can still reach in when they're stacked"),("Clip-on shelf labels","clip on bin labels pantry","The rim thickness they grip")]),
+dict(slug="baking-sheet-cutting-board-storage", batch=2, title="Storing baking sheets and cutting boards upright",
+ desc="Standing them on edge ends the noisy stack. Check these sizes to see where yours will go.",
+ pin="Stop stacking baking sheets. Stand them up", body="""
+<p><b>Stand them on edge and each one slides out on its own.</b> What you need is a cabinet with enough height for one side and enough depth for the other.</p>
+<h2>Measure your largest sheet</h2>
+<p>A US half-sheet pan is about 18 by 13 inches. Resting on its long side, it needs a little over 13 inches of height and a little over 18 inches of depth. Turned the other way, it needs about 18 inches of height and 13 of depth.</p>
+<p>Many upper cabinets are only about 12 inches deep, so a pan that size won't fit in one either way with the door closed. A base cabinet or the space above the fridge is more likely to work. Measure yours, since cabinets vary.</p>
+<h2>Count the slots</h2>
+<p>Allow one slot for each item, and a wider slot for anything thick, such as a muffin tin or a wooden board. Racks with movable dividers cope best with a mix. Muffin tins can take up as much room as several flat sheets.</p>
+<h2>Three ways to do it</h2>
+<ul><li><b>Freestanding rack:</b> easiest for renters. A wide base or non-slip feet help stop it from tipping.</li>
+<li><b>Tension rods as dividers:</b> fit them upright between the shelf and the top of the cabinet. They're cheap, but they need a firm surface at both ends.</li>
+<li><b>Screw-in dividers:</b> the steadiest, but they leave holes.</li></ul>
+<h2>Let boards dry first</h2>
+<p>Put cutting boards away only when they're fully dry, and leave air between them. Wood stored damp can warp or grow mold.</p>""",
+ shop=[("Adjustable bakeware racks","bakeware organizer rack adjustable dividers","Divider spacing, and height with your largest sheet in it"),("Cutting board holders","cutting board organizer rack","Slot width against your thickest board"),("Short tension rods","small tension rods cabinet divider","Shortest and longest length against your cabinet height")]),
 ]

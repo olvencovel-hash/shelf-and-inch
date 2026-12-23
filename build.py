@@ -47,7 +47,9 @@ page('404.html','Page not found','Page not found.',wrap('Page not found',f'<p>Tr
 urls=['','about.html','disclosure.html','privacy.html']+[f'guides/{g["slug"]}.html' for g in GUIDES]
 (O/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{B}/{u}</loc></url>' for u in urls)+'</urlset>')
 (O/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {B}/sitemap.xml\n')
-with open(R/'pinterest-pins.csv','w',newline='') as fh:
-    w=csv.writer(fh);w.writerow(['Title','Media URL','Pinterest board','Description','Link'])
-    for g in GUIDES:w.writerow([g['pin'],f'{B}/pins/{g["slug"]}.png','Small kitchen storage',g['desc'],f'{B}/guides/{g["slug"]}.html'])
+for batch,fn in ((1,'pinterest-pins.csv'),(2,'pinterest-pins-2.csv')):  # one file per batch, so pins aren't uploaded twice
+    with open(R/fn,'w',newline='') as fh:
+        w=csv.writer(fh);w.writerow(['Title','Media URL','Pinterest board','Description','Link'])
+        for g in GUIDES:
+            if g.get('batch',1)==batch:w.writerow([g['pin'],f'{B}/pins/{g["slug"]}.png','Small kitchen storage',g['desc'],f'{B}/guides/{g["slug"]}.html'])
 print('built',len(urls),'pages')
