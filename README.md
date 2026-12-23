@@ -1,7 +1,8 @@
 # Shelf & Inch
 - `config.json`: site name, web address, Amazon tag, contact email
 - `content.py`: guides. `static/`: fit tool and styles
-- Rebuild: `node pins.js && python3 build.py`. Upload everything in `public/`
+- Preview: `node pins.js && python3 build.py`, then open `public/index.html`
+- Publish: push to `main`. GitHub Actions builds the site and puts it on GitHub Pages
 - `pinterest-pins.csv`: pin titles, descriptions and links. Only valid once `base_url` is the real address
 
 Leave `amazon_tag` empty until Amazon issues one. Adding it turns on tagged links and disclosures together.

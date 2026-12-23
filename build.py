@@ -11,7 +11,7 @@ def link(q):
     if C['amazon_tag']:p['tag']=C['amazon_tag']
     return e(f"https://{C['amazon_domain']}/s?{U.urlencode(p)}")
 def page(path,title,desc,body,img='',ld='',script='',index=True):
-    d='../' if '/' in path else ''
+    d=B+'/' if path=='404.html' else '../' if '/' in path else ''  # 404 is served at any depth
     can=B+'/'+path.replace('index.html','')
     t=f'{title} | {C["name"]}' if path!='index.html' else f'{C["name"]}: {title}'
     s=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,7 +43,7 @@ mail=f'<p>Contact: <a href="mailto:{e(C["contact_email"])}">{e(C["contact_email"
 page('about.html','How we work','How our guides are made and what we have and have not tested.',wrap('How we work',f'''<p>{N} helps people in small kitchens and rentals buy storage that fits.</p><p><b>Our guides are written with AI assistance.</b> They cover measuring and choosing, which you can check yourself with a tape measure.</p><p><b>We don't claim to have tested products we haven't.</b> If we test something, the page will say so and show our own photos.</p><p>Found a mistake? Tell us and we'll correct it.</p>{mail}'''))
 page('disclosure.html','Affiliate disclosure','How this site may earn money.',wrap('Affiliate disclosure',f'<p>{DISC}</p><p>If you buy after following one of our Amazon links, we may earn a commission at no extra cost to you.</p>' if C['amazon_tag'] else '<p>This site doesn\'t currently earn money from its links. If that changes, this page and the guides will say so.</p>'))
 page('privacy.html','Privacy','What this site collects.',wrap('Privacy','<p>This site sets no cookies of its own, and has no accounts or sign-up forms. The sizes you type into the fit tool stay in your browser.</p><p>Our hosting provider may keep standard server logs, such as IP addresses. Fonts load from Google, which receives your IP address when they do.</p><p>When you follow a link to Amazon, Amazon may set cookies and its own privacy policy applies.</p>'+mail))
-page('404.html','Page not found','Page not found.',wrap('Page not found','<p>Try the <a href="/">home page</a>.</p>'),index=False)
+page('404.html','Page not found','Page not found.',wrap('Page not found',f'<p>Try the <a href="{B}/">home page</a>.</p>'),index=False)
 urls=['','about.html','disclosure.html','privacy.html']+[f'guides/{g["slug"]}.html' for g in GUIDES]
 (O/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{B}/{u}</loc></url>' for u in urls)+'</urlset>')
 (O/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {B}/sitemap.xml\n')
