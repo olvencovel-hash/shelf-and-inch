@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olvencovel-hash.github.io/shelf-and-inch/sitemap.xml
